@@ -25,7 +25,7 @@ vps-toolkit doctor
 vps-toolkit check
 ```
 
-Latest stable: [v1.0.0 release](https://github.com/Harun928/vps-toolkit/releases/tag/v1.0.0) - development continues on `main`.
+Latest release: [v1.13.0](https://github.com/Harun928/vps-toolkit/releases/tag/v1.13.0) - development continues on `main`.
 
 ## About this account
 
